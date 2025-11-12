@@ -1,0 +1,36 @@
+{
+  "name": "aberdeen-energy-hub",
+  "version": "1.0.0",
+  "description": "Aberdeen Oil & Gas Development Hub - Dynamic Website",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "aberdeen",
+    "oil-gas",
+    "energy",
+    "website",
+    "dynamic-content"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "path": "^0.12.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "directories": {
+    "doc": "doc",
+    "test": "tests"
+  },
+  "type": "commonjs"
+}

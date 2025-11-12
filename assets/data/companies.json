@@ -1,0 +1,18 @@
+[
+    {
+        "name": "BP Aberdeen",
+        "type": "Major Operator",
+        "focus": "Exploration & Production",
+        "employees": "1,500+",
+        "projects": "Clair Ridge, ETAP, Andrew",
+        "tags": ["Operator", "Exploration", "Production"]
+    },
+    {
+        "name": "Shell UK",
+        "type": "Major Operator", 
+        "focus": "Integrated Energy",
+        "employees": "2,000+",
+        "projects": "Penguins, Pierce, Jackdaw",
+        "tags": ["Operator", "Integrated", "Renewables"]
+    }
+]
